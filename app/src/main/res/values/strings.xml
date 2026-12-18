@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Seçmen Şapka</string>
+    <string name="top_bar_title">Seçmen Şapka Kontrol Paneli</string>
+    <string name="status_ready">Hazır</string>
+    <string name="status_playing">Çalıyor...</string>
+    <string name="status_stage_suspense">Gerilim Sesi Çalınıyor...</string>
+    <string name="status_stage_voice">Replik Seslendiriliyor...</string>
+    <string name="status_stage_fanfare">Kutlama Fanfarı Çalınıyor!</string>
+    <string name="trigger_button_text">KADERİ SEÇ</string>
+    <string name="trigger_button_playing">SEÇİLİYOR...</string>
+    <string name="last_fortune_title">Son Çekilen Replik</string>
+    <string name="no_fortune_yet">Henüz seçim yapılmadı.\nBaşlamak için \&apos;KADERİ SEÇ\&apos; butonuna veya cihazın ses kısma tuşuna basın.</string>
+    <string name="gift_badge">HEDİYE KAZANDI! 🎁</string>
+    <string name="stop_button_text">DURDUR</string>
+    <string name="stats_counter_format">Toplam Seçim: %1$d   |   🎁 Hediye: %2$d</string>
+    <string name="audio_resource_label">Ses Kaynağı: %1$s</string>
+    <string name="toast_audio_error">Ses dosyası bulunamadı (%1$s), sonraki aşamaya geçildi.</string>
+    <string name="toast_stopped">Tüm sesler durduruldu.</string>
+    <string name="secret_mode_hint">Gizli Mod: Cihaz ses kısma tuşuyla cebinizden tetikleyebilirsiniz.</string>
+</resources>
